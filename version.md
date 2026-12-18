@@ -5,6 +5,16 @@
 
 ---
 
+## Version 1.3.35
+
+- Added: integrate the SkillFlow menu into the status bar, with a setting to control whether its items are merged into the plugin menu
+- Added: a close button for the floating right sidebar
+
+- 新增：将 SkillFlow 菜单整合到状态栏，并提供设置以控制是否将其菜单项合并到插件菜单
+- 新增：为右侧浮动侧栏添加关闭按钮
+
+---
+
 ## Version 1.3.34
 
 - Fixed: switching between left sidebar profiles (home/diary/rules) no longer strands orphaned leaves from the right-sidebar launcher panel, which previously accumulated as duplicate icons in the launcher over time
