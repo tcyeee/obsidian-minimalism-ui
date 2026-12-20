@@ -2,9 +2,9 @@
 
 Jump to “Morning train” in your travel journal and check whether the entry is still a draft. Minimalism UI keeps the note’s properties just below its outline, so you can do both without switching tabs.
 
-![Layout comparison for By the sea. On the left, Properties is behind a tab. On the right, the outline, draft status and location are all visible beside the same note.](./public/sidebar.png)
+![By the sea in Obsidian, with the outline above a local graph linking the journal entry to Index, Kamakura and other notes.](./public/by-the-sea.webp)
 
-*Illustration of two panels sharing a tab group (left) and the configured sidebar (right).*
+*Here, the local graph sits below the outline. Switch that panel to File properties to see the draft status.*
 
 [**Add to Obsidian**](https://community.obsidian.md/plugins/minimalism-ui) · Desktop 1.13.0+ · [简体中文](README.zh.md)
 
@@ -30,8 +30,6 @@ In single-page mode, each link opens in place, so you can follow a trail of note
 Create `Index` and select it under **Settings → Minimalism UI → Interaction → Home note**. Setting or changing the home note closes other tabs in the main editor. Type `[[By the sea]]` in `Index`, follow the link, then click **Back** at the top to return to `Index`.
 
 To see which notes connect to your journal, enable the **Graph view** core plugin and change the second panel in **Default** to **Local graph**.
-
-![By the sea in Obsidian, with the outline above a local graph linking the journal entry to Index, Kamakura and other notes.](./public/by-the-sea.webp)
 
 ## Return to your usual layout
 
