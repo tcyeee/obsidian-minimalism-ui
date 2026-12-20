@@ -5,6 +5,14 @@
 
 ---
 
+## Version 1.3.37
+
+- Restored the original “By the sea” screenshots at the top of the English and Chinese READMEs. The captions explain how to switch from Local graph to File properties to see the draft status. Plugin behavior is unchanged.
+
+- 中英文 README 恢复了文首的《海边手记》原始截图。图注说明了如何将「局部关系图谱」切换为「笔记属性」来查看草稿状态。插件功能未变。
+
+---
+
 ## Version 1.3.36
 
 - Updated the English and Chinese READMEs with illustrations and steps for showing Outline and File properties together in the left sidebar. Plugin behavior is unchanged.
