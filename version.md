@@ -5,6 +5,14 @@
 
 ---
 
+## Version 1.3.36
+
+- Updated the English and Chinese READMEs with illustrations and steps for showing Outline and File properties together in the left sidebar. Plugin behavior is unchanged.
+
+- 中英文 README 新增布局示意图和操作步骤，介绍如何在左侧栏同时显示大纲和笔记属性。插件功能未变。
+
+---
+
 ## Version 1.3.35
 
 - Added: integrate the SkillFlow menu into the status bar, with a setting to control whether its items are merged into the plugin menu
